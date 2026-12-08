@@ -15,7 +15,6 @@ I lead a customer-facing consulting team at a B2B software company, and I build 
 |---|---|
 | [how-i-ship-customer-solutions](../../how-i-ship-customer-solutions) | The security and safety practices above, written up in full |
 | Case studies (coming) | Problem → approach → architecture → security choices, with screenshots on invented data |
-| [job-radar](../../job-radar) | A working tool: pulls roles from 200+ company job boards, filters them and tracks status |
 
 Most of what I build for work stays inside the company. These repos show how I think and work, not anyone's internal code. Happy to walk through any of it live.
 

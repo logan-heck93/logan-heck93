@@ -8,7 +8,7 @@ I lead a customer-facing consulting team at a B2B software company: data migrati
 |---|---|---|
 | Scope Desk | Scoping | Routes a customer's custom asks against an evidence ledger, so nothing is promised that hasn't been proven |
 | Contractor Radar | Custom solution | A board for staffing agencies' contract desks, delivered as a package customers run themselves |
-| AI workflow skills | Making it repeatable | 33 packaged AI workflows over a product API, with preview and approval before any write |
+| AI workflow skills | Making it repeatable | 32 packaged AI workflows over a product API, with preview and approval before any write |
 | [How I work](https://logan-heck93.github.io/practices.html) | Throughout | Working rules for touching customers' live data, including two mistakes that shaped them |
 
 The code for these lives in my employer's private repositories, so the site shows write-ups and screenshots on invented data. Glad to walk through any of it live.

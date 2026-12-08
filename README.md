@@ -1,23 +1,16 @@
 ## Logan Heck
 
-I lead a customer-facing consulting team at a B2B software company, and I build the solutions my customers and my team run on: data migrations, AI workflows over a product API, and custom tools built from discovery calls. I work mostly post-sale, and pre-sale when a deal needs a working prototype.
+I lead a customer-facing consulting team at a B2B software company: data migrations, onboarding, and the custom asks that come out of a sale. I also build the tools that work runs on, mostly in Python against the product's API, and increasingly with AI assistants over MCP.
 
-**The hard part is rarely the code. It's security.** Every build here touches someone else's live business data, so I design for that first:
+**Selected work: [logan-heck93.github.io](https://logan-heck93.github.io)**
 
-- **Writes are reversible.** Backup export before any change, a small test batch covering every record type, and a reconcile at the end: loaded + skipped + errored must equal what we started with.
-- **Access is short-lived and scoped.** Tokens we issue expire on a date we set. Keys never appear in output and are deleted at the end of an engagement. No customer database access without explicit sign-off.
-- **AI assists, code decides.** An assistant can draft, suggest and summarise, but the data steps stay as fixed code with checks. Models invent columns and report success they didn't have.
-- **Customer work stays separated.** Internal repos and customer-facing repos are kept apart so one customer never sees another's work.
+| Build | Stage | What it shows |
+|---|---|---|
+| Scope Desk | Scoping | Routes a customer's custom asks against an evidence ledger, so nothing is promised that hasn't been proven |
+| Contractor Radar | Custom solution | A board for staffing agencies' contract desks, delivered as a package customers run themselves |
+| AI workflow skills | Making it repeatable | 33 packaged AI workflows over a product API, with preview and approval before any write |
+| [How I work](https://logan-heck93.github.io/practices.html) | Throughout | Working rules for touching customers' live data, including two mistakes that shaped them |
 
-### What's here
+The code for these lives in my employer's private repositories, so the site shows write-ups and screenshots on invented data. Glad to walk through any of it live.
 
-| Repo | What it shows |
-|---|---|
-| [how-i-ship-customer-solutions](../../how-i-ship-customer-solutions) | The security and safety practices above, written up in full |
-| Case studies (coming) | Problem → approach → architecture → security choices, with screenshots on invented data |
-
-Most of what I build for work stays inside the company. These repos show how I think and work, not anyone's internal code. Happy to walk through any of it live.
-
-**Tools:** Python, SQL and Postgres, REST APIs, MCP, Claude Code, GitHub Actions.
-
-Charlotte, NC.
+**Tools:** Python, SQL and Postgres, REST APIs, MCP, Claude Code, GitHub Actions. Charlotte, NC.

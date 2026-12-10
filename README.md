@@ -6,10 +6,10 @@ I lead technical consulting teams, and I build the solutions they sell and deliv
 
 | | |
 |---|---|
+| **450+** | customer data migrations delivered by teams I lead |
+| **3 yrs** | leading technical consulting teams, up to 15 people; a team of 6 today |
 | **24,000** | records restored into a live system, after a 250-row test batch covering all 17 record types |
 | **32** | AI workflow skills shipped; every one that writes data waits for approval |
-| **117** | product capabilities in a scoping ledger, each backed by dated evidence |
-| **89** | automated tests on one customer build, run against an API built to fail |
 
 **How I keep customer data safe**
 - **Nothing writes by default.** Dry run first, a test batch covering every record type, then reconcile: expected = loaded + skipped + errored.

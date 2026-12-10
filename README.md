@@ -1,16 +1,21 @@
 ## Logan Heck
 
-I lead a customer-facing consulting team at a B2B software company: data migrations, onboarding, and the custom asks that come out of a sale. I also build the tools that work runs on, mostly in Python against the product's API, and increasingly with AI assistants over MCP.
+I lead technical consulting teams, and I build the solutions they sell and deliver: scoping engines, customer dashboards, data migrations and AI workflows, on a B2B recruiting platform's API. Customer data gets handled like it's mine.
 
-**Selected work: [logan-heck93.github.io](https://logan-heck93.github.io)**
+**Selected work: [logan-heck93.github.io](https://logan-heck93.github.io)** · **Runnable code: [safe-sync](https://github.com/logan-heck93/safe-sync)**
 
-| Build | Stage | What it shows |
-|---|---|---|
-| Scope Desk | Scoping | Routes a customer's custom asks against an evidence ledger, so nothing is promised that hasn't been proven |
-| Contractor Radar | Custom solution | A board for staffing agencies' contract desks, delivered as a package customers run themselves |
-| AI workflow skills | Making it repeatable | 32 packaged AI workflows over a product API, with preview and approval before any write |
-| [How I work](https://logan-heck93.github.io/practices.html) | Throughout | Working rules for touching customers' live data, including two mistakes that shaped them |
+| | |
+|---|---|
+| **24,000** | records restored into a live system, after a 250-row test batch covering all 17 record types |
+| **32** | AI workflow skills shipped; every one that writes data waits for approval |
+| **117** | product capabilities in a scoping ledger, each backed by dated evidence |
+| **89** | automated tests on one customer build, run against an API built to fail |
 
-The code for these lives in my employer's private repositories, so the site shows write-ups and screenshots on invented data. Glad to walk through any of it live.
+**How I keep customer data safe**
+- **Nothing writes by default.** Dry run first, a test batch covering every record type, then reconcile: expected = loaded + skipped + errored.
+- **Everything can be undone.** Rollback logs written as changes land, one-command revert, every write read back.
+- **Nothing leaks.** Short-lived scoped keys, a leak scan that blocks the release, and AI that suggests while code decides.
+
+[safe-sync](https://github.com/logan-heck93/safe-sync) is those rules as code: a small open-source CLI with a mock API that fails on purpose and tests that prove each control catches it. The rest of my builds were made for my employer, so their code stays private; the site shows write-ups and screenshots on invented data. Glad to walk through any of it live.
 
 **Tools:** Python, SQL and Postgres, REST APIs, MCP, Claude Code, GitHub Actions. Charlotte, NC.

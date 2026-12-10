@@ -1,6 +1,6 @@
 ## Logan Heck
 
-I lead technical consulting teams, and I build the solutions they sell and deliver: scoping engines, customer dashboards, data migrations and AI workflows, on a B2B recruiting platform's API. Customer data gets handled like it's mine.
+I lead technical consulting teams, and I build the solutions they sell and deliver: scoping engines, customer dashboards, data migrations and AI workflows, on a B2B recruiting platform's API. I handle customer data like it's mine.
 
 **Selected work: [logan-heck93.github.io](https://logan-heck93.github.io)**
 

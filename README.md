@@ -2,7 +2,7 @@
 
 I lead technical consulting teams, and I build the solutions they sell and deliver: scoping engines, customer dashboards, data migrations and AI workflows, on a B2B recruiting platform's API. Customer data gets handled like it's mine.
 
-**Selected work: [logan-heck93.github.io](https://logan-heck93.github.io)** · **Runnable code: [safe-sync](https://github.com/logan-heck93/safe-sync)**
+**Selected work: [logan-heck93.github.io](https://logan-heck93.github.io)**
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ I lead technical consulting teams, and I build the solutions they sell and deliv
 - **Everything can be undone.** Rollback logs written as changes land, one-command revert, every write read back.
 - **Nothing leaks.** Short-lived scoped keys, a leak scan that blocks the release, and AI that suggests while code decides.
 
-[safe-sync](https://github.com/logan-heck93/safe-sync) is those rules as code: a small open-source CLI with a mock API that fails on purpose and tests that prove each control catches it. The rest of my builds were made for my employer, so their code stays private; the site shows write-ups and screenshots on invented data. Glad to walk through any of it live.
+My builds were made for my employer, so their code stays private; the site shows write-ups and screenshots on invented data. Glad to walk through any of it live.
 
 **Tools:** Python, SQL and Postgres, REST APIs, MCP, Claude Code, GitHub Actions. Charlotte, NC.
